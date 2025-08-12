@@ -1,0 +1,1 @@
+2025-05-13 13:13:45 -     Error fetching URL: https://www.amazon.com/promocode/A3QSA98G6E5574 - Status code: 503

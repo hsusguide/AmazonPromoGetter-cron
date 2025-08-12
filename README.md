@@ -1,0 +1,1 @@
+# AmazonPromoGetter-cron

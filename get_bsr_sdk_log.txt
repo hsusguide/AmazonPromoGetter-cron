@@ -1,0 +1,22 @@
+2025-05-28 14:59:21 - INFO - Starting BSR fetching process (get_bsr_sdk_v1.py using official SDK)...
+2025-05-28 14:59:21 - ERROR - Missing one or more PAAPI credentials for SDK in .env file: marketplace_id
+2025-05-28 14:59:21 - ERROR - Ensure PAAPI_ACCESS_KEY, PAAPI_SECRET_KEY, PAAPI_PARTNER_TAG, PAAPI_HOST, PAAPI_REGION, PAAPI_MARKETPLACE_ID are set.
+2025-05-28 14:59:21 - CRITICAL - Failed to load PAAPI configuration for SDK. Exiting.
+2025-05-28 15:00:41 - INFO - Starting BSR fetching process (get_bsr_sdk_v1.py using official SDK)...
+2025-05-28 15:00:41 - INFO - PAAPI SDK Config Loaded: PartnerTag=shih-chiehhsu-20, Region=us-east-1, Host=webservices.amazon.com, MarketplaceID=ATVPDKIKX0DER
+2025-05-28 15:00:41 - CRITICAL - Failed to initialize PAAPI SDK client: ApiClient.__init__() missing 4 required positional arguments: 'access_key', 'secret_key', 'host', and 'region'
+2025-05-28 15:05:19 - INFO - Starting BSR fetching process (get_bsr_sdk_v1.py using official SDK)...
+2025-05-28 15:05:19 - INFO - PAAPI SDK Config Loaded: PartnerTag=shih-chiehhsu-20, Region=us-east-1, Host=webservices.amazon.com, MarketplaceID=ATVPDKIKX0DER
+2025-05-28 15:05:19 - INFO - Latest input CSV found: /Volumes/Crucial4T/Hsusguide.com/AmazonPromoGetter/cron/CSV_OUTPUT/scraped_promos_page_20250528_140241.csv
+2025-05-28 15:05:19 - INFO - Collected 321 unique ASINs for BSR lookup.
+2025-05-28 15:05:19 - INFO - SDK: Fetching BSR for ASIN batch: B0D87CWRSD, B0DSBVT511, B0F33QZBC7, B0DCK6DNJ5, B09Q8V26M1, B096P5ZQ34, B0D9BQG3K8, B0DG2VNNXR, B0DR2XZHN2, B0DPKK7B25
+2025-05-28 15:12:05 - INFO - Starting BSR fetching process (get_bsr_sdk_v1.py using official SDK)...
+2025-05-28 15:12:05 - INFO - PAAPI SDK Config Loaded: PartnerTag=shih-chiehhsu-20, Region=us-east-1, Host=webservices.amazon.com, MarketplaceID=ATVPDKIKX0DER
+2025-05-28 15:12:05 - INFO - Latest input CSV found: /Volumes/Crucial4T/Hsusguide.com/AmazonPromoGetter/cron/CSV_OUTPUT/scraped_promos_page_20250528_140241.csv
+2025-05-28 15:12:05 - INFO - Collected 321 unique ASINs for BSR lookup.
+2025-05-28 15:12:05 - INFO - SDK: Fetching BSR for ASIN batch: B0DPXG9K5T, B0CTH54T94, B0CHV2QQ3Z, B0CRHLG7BK, B09YJYT8FS, B0D53PCWZ4, B0CDRQCJTH, B0DK4LLNV7, B08HNFBSHW, B0D41JY6NP
+2025-05-28 15:18:15 - INFO - Starting BSR fetching process (get_bsr_sdk_v1.py using official SDK)...
+2025-05-28 15:18:15 - INFO - PAAPI SDK Config Loaded: PartnerTag=shih-chiehhsu-20, Region=us-east-1, Host=webservices.amazon.com, MarketplaceID=ATVPDKIKX0DER
+2025-05-28 15:18:15 - INFO - Latest input CSV found: /Volumes/Crucial4T/Hsusguide.com/AmazonPromoGetter/cron/CSV_OUTPUT/scraped_promos_page_20250528_140241.csv
+2025-05-28 15:18:15 - INFO - Collected 321 unique ASINs for BSR lookup.
+2025-05-28 15:18:15 - INFO - SDK: Fetching BSR for ASIN batch: B0CSK4LBB6, B0DPSM1VN7, B0BK3R7G1Y, B0DH2QX781, B0DLGG6CSH, B0DJVDQ2R4, B0DXPR53GT, B0DRYQLXCY, B0DPPR3DSH, B0DSZ8F7M4

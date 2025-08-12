@@ -1,0 +1,68 @@
+{
+  "version": "0.2",
+  "language": "en",
+  "words": [
+    // User's original words (with some PAAPI variations consolidated)
+    "adsystem",
+    "apng",
+    "asins",
+    "dedupe",
+    "DEDUPE",
+    "domcontentloaded",
+    "dotenv",
+    "extrasaction",
+    "infile",
+    "KHTML",
+    "modelos", // Assuming this is intentional (e.g., Spanish or specific term)
+    "Modelos", // Assuming this is intentional
+    "noopener",
+    "noreferrer",
+    "paapi",   // cspell is generally case-insensitive, but including common variants is fine
+    "PAAPI",
+    "Paapi",
+    "Paperwhite", // Added from script context
+    "perc",
+    "playwright",
+    "pycache",
+    "Pylance",
+    // My suggestions & script-specific terms
+    "ASIN",    // Often uppercase
+    "boto3",
+    "BrowseNodeInfo",
+    "BrowseNodes",
+    "BSRInfo",
+    "Crucial4T", // From your path, potentially in comments
+    "DisplayValue",
+    "GetItems",
+    "Hsusguide", // From your path, potentially in comments
+    "INVALIDASIN", // Example ASIN from script
+    "ItemIds",
+    "mkdir",
+    "py",
+    "SalesRank",
+    "venv",
+    "webservice",
+    "webservices",
+    "WRWNW"    // Example ASIN part from script
+  ],
+  "ignoreWords": [
+    // You can also add words here if you want them ignored project-wide
+    // but don't necessarily want to add them to the "dictionary"
+  ],
+  "ignorePaths": [
+    "node_modules/**",
+    "*.lock",
+    "dist/**",
+    "build/**",
+    "venv/**", // More specific ignore for virtual environments
+    ".venv/**",
+    "*.pyc",
+    "__pycache__/**",
+    ".git/**",
+    ".vscode/**", // If you use VS Code specific settings files
+    ".DS_Store",
+    ".env" // Good to ignore the .env file content itself
+  ],
+  "allowCompoundWords": true,
+  "caseSensitive": false // Explicitly setting default behavior for clarity
+}

@@ -1,0 +1,70 @@
+# =========================
+# macOS
+# =========================
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Env / secrets files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+
+# Packaging / build artifacts
+build/
+dist/
+wheels/
+*.egg-info/
+.eggs/
+*.egg
+
+# Test / coverage / tooling
+.pytest_cache/
+.coverage*
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.pyre/
+.pytype/
+.ruff_cache/
+
+# Editors / IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Jupyter
+.ipynb_checkpoints/
+
+# =========================
+# Project-specific outputs
+# =========================
+LOGS/
+cycle_output/
+promo_cycle_log*.txt
+
+# =========================
+# OAuth tokens & creds
+# =========================
+token.json
+credentials.json
+credentials_*.json
